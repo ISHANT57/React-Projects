@@ -1,78 +1,41 @@
-# 🌐 React Projects Collection
+# React Projects
 
-This repository contains a collection of React.js projects built as part of my learning journey. Each project demonstrates a unique concept or functionality using modern React practices like hooks, context API, routing, and component-based architecture.
+Practice projects I built while learning React.
 
-## 🚀 Technologies Used
+## What it is
 
-- React JS
-- JavaScript (ES6+)
-- HTML5 + CSS3
-- Tailwind CSS / Bootstrap (project specific)
-- React Router DOM
-- LocalStorage / APIs (if used)
+This repo holds small React apps I made while learning the basics: components, props and state, hooks, the Context API, routing, and fetching data from public APIs. They are practice projects, not finished products. Each folder is its own Vite app with its own `package.json`.
 
----
+## What's inside
 
-## 📂 Project Structure
+| Project | Description |
+|---------|-------------|
+| [Recipe-App](Recipe-App/) | Search recipes from [TheMealDB](https://www.themealdb.com/api.php), open a recipe's details, and bookmark recipes (saved in `localStorage`). It also has an "add recipe" form that keeps recipes in React context, plus login and register pages that are UI only (no real authentication). |
+| [Weather App](Weather%20App/) | Search a city and see its current temperature, humidity and wind speed from the [OpenWeatherMap](https://openweathermap.org/api) API. |
 
-Each folder inside the repository is a separate React project. Common features include:
+## Tech stack
 
-- Component-based architecture
-- useState, useEffect, useContext
-- Clean UI with responsive design
-- Project-specific functionality (To-do app, weather app, recipe app, etc.)
+- React 19 with Vite
+- JavaScript (ES6+), JSX
+- React Router DOM and the Context API (Recipe-App)
+- Tailwind CSS (Recipe-App), plain CSS (Weather App)
+- ESLint
 
-🙏 Special Thanks
-A huge thanks to Hitesh Choudhary and the Chai aur Code community for their incredible content, mentorship, and dedication to teaching modern web development.
-This journey wouldn’t have been possible without your clear explanations and practical approach.
-☕❤️ #ChaiAurCode #LearnWithHitesh
+## How to run
 
+You need Node.js and npm.
 
-
-
-
-🧠 What I Learned
-Fundamentals of React (JSX, Components, Props, State)
-
-Hooks: useState, useEffect, useContext
-
-Routing with react-router-dom
-
-Fetching data from APIs and displaying it dynamically
-
-Responsive design using TailwindCSS and CSS modules
-
-Debugging and developer tools
-
-📌 Future Improvements
-Add deployment links (Netlify/Vercel)
-
-Improve UI/UX with animations
-
-Use Redux Toolkit for global state (in bigger apps)
-
-Add unit tests using React Testing Library / Jest
-
----
-
-## 📦 How to Run
-
-> Make sure you have Node.js and npm installed
-
-### Clone the Repository
 ```bash
 git clone https://github.com/ISHANT57/React-Projects.git
-cd React-Projects/your-project-folder
+cd React-Projects/Recipe-App      # or: cd "React-Projects/Weather App"
+npm install
+npm run dev
+```
 
+Then open the local URL Vite prints (usually http://localhost:5173).
 
----
+The Weather App needs an OpenWeatherMap API key. It is currently set in `src/components/Weather.jsx`.
 
+## Thanks
 
-
-
-
-
-
-
-
-
+Thanks to Hitesh Choudhary and the Chai aur Code community, whose React lessons I followed while building these projects.
